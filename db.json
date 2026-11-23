@@ -1,0 +1,80 @@
+{
+  "user": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "email": "orgesmurati@example.com"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "email": "janesmith@example.com"
+    },
+    {
+      "name": "orges",
+      "email": "muratiorges40@gmail.com",
+      "id": "0xIYUX4NTxQ"
+    },
+    {
+      "name": "orges",
+      "email": "muratiorges40@gmail.com",
+      "id": "_GQzmLCqbmY"
+    },
+    {
+      "name": "",
+      "email": "",
+      "id": "P5PsaBHIpFE"
+    },
+    {
+      "name": "",
+      "email": "",
+      "id": "bh2nXoYjYI0"
+    },
+    {
+      "name": "wpod",
+      "email": "muratiorges40@gmail.com",
+      "id": "hYCTwL9kXCQ"
+    },
+    {
+      "name": "",
+      "email": "",
+      "id": "2uE2JcDnijc"
+    },
+    {
+      "name": "",
+      "email": "",
+      "id": "eLm8Yz7TTZU"
+    },
+    {
+      "name": "orges",
+      "email": "tets",
+      "id": "9VTIYV_w7rA"
+    },
+    {
+      "name": "",
+      "email": "",
+      "id": "UyiOrS_1oOA"
+    },
+    {
+      "name": "",
+      "email": "",
+      "id": "bVVs5PJMQkg"
+    },
+    {
+      "name": "orges",
+      "email": "muati",
+      "id": "DacWsWX8pp8"
+    },
+    {
+      "name": "wsdsad",
+      "email": "sad",
+      "id": "_7ele7Dh3n4"
+    },
+    {
+      "name": "",
+      "email": "",
+      "id": "DGAA9mB9TZ4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
